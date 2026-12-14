@@ -83,19 +83,10 @@ permalink: /
 
 ## Wichtig zu wissen
 
-| Was | Info |
+| | |
 |---|---|
-| ÖBB-App | Vor der Reise installieren, Tickets darin kaufen · [iPhone](https://apps.apple.com/at/app/%C3%B6bb/id1041401604) · [Android](https://play.google.com/store/apps/details?id=at.oebb.ts) |
-| Check-in Hotel | Freitag bis 22.00 |
-| Check-out Hotel | Sonntag bis 11.00 |
-| Wetter | 3–5 °C, dunkel ab 16.00 · wasserdichte Schuhe wichtiger als dicke Jacke |
-
-**Packliste**
-
-| Was | Wofür |
-|---|---|
-| Warme Schuhe, Mütze, Handschuhe | Märkte bei Dunkelheit, 3–5 °C |
-| Handy-Akku | Tickets, ÖBB-App, Uber |
-| Ladekabel, EU-Stecker | Steckdosen wie in der Schweiz, Typ-J-Stecker passen meist |
+| ÖBB-App | [iPhone](https://apps.apple.com/at/app/%C3%B6bb/id1041401604) · [Android](https://play.google.com/store/apps/details?id=at.oebb.ts) |
+| Wetter | 3–5 °C, dunkel ab 16.00 |
+| Einpacken | Warme, wasserdichte Schuhe · Mütze · Handschuhe · Ladekabel · Adapter für dreipolige Schweizer Stecker |
 
 <sub>Bilder: Wikimedia Commons · Graben © VasuVR, CC BY 4.0 · Rathausplatz © Geolina163, CC BY-SA 4.0 · Hofburg © Rafa Esteve, CC BY-SA 4.0</sub>
