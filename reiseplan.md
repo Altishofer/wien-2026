@@ -35,7 +35,7 @@ permalink: /
 
 <p class="kicker">Kaiserstadt</p>
 
-<div class="pics"><img src="img/hofburg-nacht.jpg" alt="Hofburg, Michaelertor"><img src="img/prunksaal.jpg" alt="Prunksaal der Nationalbibliothek"></div>
+<img class="hero" src="img/hofburg-nacht.jpg" alt="Hofburg, Michaelertor">
 
 | Zeit | Programm | Info | Buchen |
 |---|---|---|---|
@@ -44,10 +44,7 @@ permalink: /
 | 12.30 | [Kohlmarkt → Graben → Peterskirche](https://www.google.com/maps/dir/?api=1&origin=Michaelerplatz%2C+Wien&destination=Peterskirche%2C+Petersplatz%2C+Wien&waypoints=Kohlmarkt%2C+Wien%7CGraben%2C+Wien&travelmode=walking) | Spaziergang · Kirche Eintritt frei | |
 | 13.15 | [Stephansdom](https://www.google.com/maps/search/?api=1&query=Stephansdom%2C+Stephansplatz%2C+Wien) | 10 Min. zu Fuss | |
 | 14.00 | [Zum Schwarzen Kameel](https://www.google.com/maps/search/?api=1&query=Zum+Schwarzen+Kameel%2C+Bognergasse+5%2C+Wien) | Mittagessen · Restaurant 1. Stock · 7 Min. zu Fuss · Küche bis 14.30, gleich bestellen | reserviert, 2 Personen |
-| 15.45 | [Prunksaal der Nationalbibliothek](https://www.google.com/maps/search/?api=1&query=Prunksaal+Nationalbibliothek%2C+Josefsplatz+1%2C+Wien) | Barocker Bibliothekssaal | **[Tickets](https://www.onb.ac.at/museen/prunksaal)** |
-| 16.40 | [Café Landtmann](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Landtmann%2C+Universit%C3%A4tsring+4%2C+Wien) | Kaffee und Kuchen | **[Reservieren](https://www.landtmann.at)** |
-| 17.30 | Hotel | 10 Min. zu Fuss | |
-| ab 18.00 | Abend zu viert | frei, Programm offen | |
+| ab 15.30 | Frei | Abend zu viert, Programm offen | |
 
 ## Sonntag, 20. Dezember
 
@@ -101,4 +98,4 @@ permalink: /
 | Handy-Akku | Tickets, ÖBB-App, Uber |
 | Ladekabel, EU-Stecker | Steckdosen wie in der Schweiz, Typ-J-Stecker passen meist |
 
-<sub>Bilder: Wikimedia Commons · Graben © VasuVR, CC BY 4.0 · Rathausplatz © Geolina163, CC BY-SA 4.0 · Hofburg © Rafa Esteve, CC BY-SA 4.0 · Prunksaal © Richard Hopkins, CC BY 2.0</sub>
+<sub>Bilder: Wikimedia Commons · Graben © VasuVR, CC BY 4.0 · Rathausplatz © Geolina163, CC BY-SA 4.0 · Hofburg © Rafa Esteve, CC BY-SA 4.0</sub>
