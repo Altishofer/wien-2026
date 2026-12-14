@@ -82,6 +82,7 @@ permalink: /
 | Fahrt | Ticket | Gilt für |
 |---|---|---|
 | Freitag | Flughafen Wien → Wien · 2 Personen | Zug, Bus, Tram, U-Bahn |
+| Nicht nehmen | CAT (City Airport Train) | teurer, fährt derzeit nur als Bus, ÖBB-Ticket gilt dort nicht |
 
 ## Wichtig zu wissen
 
