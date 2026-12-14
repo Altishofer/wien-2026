@@ -12,7 +12,7 @@ permalink: /
   </div>
 </div>
 
-<p class="tagline">Weihnachtsmärkte · <i>Die Physiker</i> im Burgtheater</p>
+<p class="tagline">Weihnachtsmärkte · Hofburg · Altstadt</p>
 
 ## Freitag, 18. Dezember
 
@@ -33,7 +33,7 @@ permalink: /
 
 ## Samstag, 19. Dezember
 
-<p class="kicker">Kaiserstadt und Theater</p>
+<p class="kicker">Kaiserstadt</p>
 
 <div class="pics"><img src="img/hofburg-nacht.jpg" alt="Hofburg, Michaelertor"><img src="img/prunksaal.jpg" alt="Prunksaal der Nationalbibliothek"></div>
 
@@ -46,35 +46,8 @@ permalink: /
 | 14.00 | [Zum Schwarzen Kameel](https://www.google.com/maps/search/?api=1&query=Zum+Schwarzen+Kameel%2C+Bognergasse+5%2C+Wien) | Mittagessen · Restaurant 1. Stock · 7 Min. zu Fuss · Küche bis 14.30, gleich bestellen | reserviert, 2 Personen |
 | 15.45 | [Prunksaal der Nationalbibliothek](https://www.google.com/maps/search/?api=1&query=Prunksaal+Nationalbibliothek%2C+Josefsplatz+1%2C+Wien) | Barocker Bibliothekssaal | **[Tickets](https://www.onb.ac.at/museen/prunksaal)** |
 | 16.40 | [Café Landtmann](https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Landtmann%2C+Universit%C3%A4tsring+4%2C+Wien) | Kaffee und Kuchen | **[Reservieren](https://www.landtmann.at)** |
-| 17.30 | Hotel | umziehen · 10 Min. zu Fuss | |
-| 18.25 | [Burgtheater](https://www.google.com/maps/search/?api=1&query=Burgtheater%2C+Universit%C3%A4tsring+2%2C+Wien) | → [Theaterabend](#theaterabend) | |
-| 19.30 | *Die Physiker*, Premiere | | |
-| ca. 22.30 | Hotel | 10 Min. zu Fuss | |
-
-### Theaterabend
-
-<img class="hero" src="img/burgtheater-nacht.jpg" alt="Burgtheater bei Nacht">
-
-| Zeit | Ablauf |
-|---|---|
-| 18.30 | Foyers offen |
-| 18.45 | Buffet 1. Pausenfoyer offen |
-| 19.30 | Beginn |
-
-| Theater | Details |
-|---|---|
-| Stück | Friedrich Dürrenmatt, *Die Physiker* · neuer Epilog von Wilke Weermann · vorher lesen, 90 Seiten |
-| Karten | als PDF auf dem Handy und ausgedruckt dabei · Platznummern merken |
-| Eingang | Haupteingang am Ring, gegenüber dem Rathaus · 18.25 dort sein |
-| Garderobe | Pflicht für Mäntel, Schirme, grosse Taschen · jeder Rang hat seine eigene · im Ticket enthalten |
-| Programmheft | beim Saalpersonal im Foyer kaufen · Besetzung und Inszenierung |
-| Feststiegen | links und rechts vom Foyer · Deckenbilder von Gustav Klimt · vor Beginn oder in der Pause anschauen |
-| Saal | öffnet 19.00 · Platz mit Saalpersonal suchen, Sitzreihe vom Gang her betreten · Handy ganz aus, keine Fotos |
-| Nacheinlass | nur in der Pause · Dauer und Pause ab Premierentag bekannt |
-| Getränke | **[Vorbestellen](https://my.smorder.at/web/locations/9841/events)** für Einlass und Pause · ab ca. 12.12. bis 19.12., 16.30 |
-| Applaus | erst am Schluss · an der Premiere verbeugt sich das ganze Ensemble, danach das Regieteam · Bravo ist üblich, Buh nicht |
-| Kleidung | Premiere: er dunkles Sakko und Hemd, sie Kleid oder elegante Hose · keine Turnschuhe · kein offizieller Dresscode |
-| Kontakt | +43 1 51444 4545 · [burgtheater.at](https://www.burgtheater.at) |
+| 17.30 | Hotel | 10 Min. zu Fuss | |
+| ab 18.00 | Abend zu viert | frei, Programm offen | |
 
 ## Sonntag, 20. Dezember
 
@@ -123,11 +96,8 @@ permalink: /
 
 | Was | Wofür |
 |---|---|
-| Theaterkleidung | Sakko und Hemd · Kleid oder elegante Hose · Lederschuhe · wird am Samstag um 17.30 im Hotel angezogen |
 | Warme Schuhe, Mütze, Handschuhe | Märkte bei Dunkelheit, 3–5 °C |
-| Kleine Tasche | für den Theaterabend, grosse Taschen müssen an die Garderobe |
 | Handy-Akku | Tickets, ÖBB-App, Uber |
 | Ladekabel, EU-Stecker | Steckdosen wie in der Schweiz, Typ-J-Stecker passen meist |
-| Die Physiker | gelesen |
 
-<sub>Bilder: Wikimedia Commons · Graben © VasuVR, CC BY 4.0 · Rathausplatz © Geolina163, CC BY-SA 4.0 · Hofburg © Rafa Esteve, CC BY-SA 4.0 · Prunksaal © Richard Hopkins, CC BY 2.0 · Burgtheater © Olgierd Schönwald, CC BY-SA 3.0</sub>
+<sub>Bilder: Wikimedia Commons · Graben © VasuVR, CC BY 4.0 · Rathausplatz © Geolina163, CC BY-SA 4.0 · Hofburg © Rafa Esteve, CC BY-SA 4.0 · Prunksaal © Richard Hopkins, CC BY 2.0</sub>
