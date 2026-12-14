@@ -22,7 +22,7 @@ permalink: /
 
 | Zeit | Programm | Info | Buchen |
 |---|---|---|---|
-| 13.30 | Flughafen Zürich | Abflug 15.05 | |
+| 13.30 | Flughafen Zürich | Abflug 15.05 | gebucht bei SWISS |
 | 16.25 | Ankunft Flughafen Wien | Zug + Bus → [Anreise](#anreise) | |
 | 17.50 | [Boutique Hotel Columbia](https://www.google.com/maps/search/?api=1&query=Boutique+Hotel+Columbia%2C+Kochgasse+9%2C+1080+Wien) | Check-in bis 22.00 | |
 | 18.05 | [Weihnachtsmarkt Rathausplatz](https://www.google.com/maps/search/?api=1&query=Christkindlmarkt+Rathausplatz%2C+Wien) | 8 Min. zu Fuss · bis 22.00 | |
@@ -57,7 +57,7 @@ permalink: /
 | 10.20 | Hotel | Gepäck holen | |
 | 10.30 | Uber zum Flughafen | ca. 35 Min. → [Anreise](#anreise) | |
 | 11.05 | Flughafen Wien | | |
-| 12.55 | Abflug | Ankunft Zürich 14.20 | |
+| 12.55 | Abflug | Ankunft Zürich 14.20 | gebucht bei SWISS |
 
 ## Anreise
 
